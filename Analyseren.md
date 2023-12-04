@@ -1,1 +1,1 @@
-njn
+Voor elke button heb ik van te voren bedacht wat ik wilde maken en hoe ik dat zou kunnen doen. Daarnaast heb ik alle bronnen uit de opdrachtomschrijving bekeken en gelezen.

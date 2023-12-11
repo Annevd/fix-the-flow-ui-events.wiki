@@ -14,3 +14,7 @@ Om mijn interacties te gaan bouwen heb ik de aanpak uit de instructies aangehoud
 
 ProTip: Gebruik bij elke stap ```console.log()``` om te controleren of alles werkt zoals je verwacht dat het werkt.
 
+### DoD
+- [x] Je hebt minstens tien interactie experimenten in code geïmplementeerd;
+- [ ]  Bij elke schets staat een korte beschrijving van de interactie;
+- [ ] Bij elke schets staat een korte uitleg hoe je code werkt;

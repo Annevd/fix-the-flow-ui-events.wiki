@@ -20,42 +20,71 @@ ProTip: Gebruik bij elke stap ```console.log()``` om te controleren of alles wer
 **Beschrijving:**
 
 ![UI1](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/959c8cec-a54a-4c0d-99f2-876739fc7765)
+
+[Interactie 1](https://annevd.github.io/fix-the-flow-ui-events/#frontend)
+
 ### 2
 **Beschrijving:**
 
 ![UI2](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/f3dcf5b8-597a-4137-9187-652fed77a1c6)
+
+[Interactie 2](https://annevd.github.io/fix-the-flow-ui-events/#design)
+
 ### 3
 **Beschrijving:**
 
 ![UI3](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/5fd4641c-67a2-4d48-a629-dc07b5b0f873)
+
+[Interactie 3](https://annevd.github.io/fix-the-flow-ui-events/#and)
+
 ### 4
 **Beschrijving:**
 
 ![UI4](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/c4787e72-24fc-4ba7-ba48-f1488f86c23f)
+
+[Interactie 4](https://annevd.github.io/fix-the-flow-ui-events/#development)
+
 ### 5
 **Beschrijving:**
 
 ![UI5](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/5aaff928-2045-4f62-8fb1-7808b9c34125)
+
+[Interactie 5](https://annevd.github.io/fix-the-flow-ui-events/#sprint-5)
+
 ### 6
 **Beschrijving:**
 
 ![UI6](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/0db3476d-6a45-432e-8e3f-4cf71bb9832b)
+
+[Interactie 6](https://annevd.github.io/fix-the-flow-ui-events/#fix)
+
 ### 7
 **Beschrijving:**
 
 ![UI7](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/8717ec24-1b5b-486a-b1c6-7fac49ffef70)
+
+[Interactie 7](https://annevd.github.io/fix-the-flow-ui-events/#the)
+
 ### 8
 **Beschrijving:**
 
 ![UI8](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/40da525a-a2db-4611-8076-9482c039d289)
+
+[Interactie 8](https://annevd.github.io/fix-the-flow-ui-events/#flow)
+
 ### 9
 **Beschrijving:**
 
 ![UI9](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/a5bc6ec5-54d3-4cd2-9878-8d1f22f5a7c0)
+
+[Interactie 9](https://annevd.github.io/fix-the-flow-ui-events/#user)
+
 ### 10
 **Beschrijving:**
 
 ![UI10](https://github.com/Annevd/fix-the-flow-ui-events/assets/144004647/146cba6c-25e8-4404-8f7f-64977d1cb2ae)
+
+[Interactie 10](https://annevd.github.io/fix-the-flow-ui-events/#interface)
 
 
 ## DoD
